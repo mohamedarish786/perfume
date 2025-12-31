@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #f7f6e8;
+        font-family: "Georgia", serif;
+        color: #123b1e;
+    }
+
+    .container {
+        width: 80%;
+        max-width: 900px;
+        margin: 70px auto;
+    }
+
+    h1 {
+        font-size: 36px;
+        margin-bottom: 40px;
+        font-weight: normal;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .row {
+        display: flex;
+        gap: 40px;
+        margin-bottom: 35px;
+    }
+
+    .field {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        font-size: 17px;
+    }
+
+    label {
+        margin-bottom: 8px;
+    }
+
+    input, textarea {
+        border: none;
+        border-bottom: 2px solid #123b1e;
+        background: transparent;
+        padding: 8px 0;
+        font-size: 17px;
+        outline: none;
+        resize: none;
+    }
+
+    textarea {
+        height: 120px;
+    }
+
+    button {
+        background: #123b1e;
+        color: white;
+        border: none;
+        padding: 14px 50px;
+        border-radius: 30px;
+        font-size: 18px;
+        cursor: pointer;
+        margin-top: 25px;
+    }
+
+    button:hover {
+        background: #0f3319;
+    }
+
+    @media(max-width: 700px){
+        .row {
+            flex-direction: column;
+        }
+    }
+     /* ---------------------------------------------
+       RESPONSIVE MEDIA QUERIES
+    ----------------------------------------------*/
+
+    /* Phones (small devices) */
+    @media(max-width: 480px) {
+        .container {
+            width: 90%;
+            margin: 40px auto;
+        }
+
+        h1 {
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .row {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        input, textarea {
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px 0;
+            font-size: 17px;
+        }
+    }
+
+    /* Large phones / Small tablets */
+    @media(min-width: 481px) and (max-width: 768px) {
+        .container {
+            width: 85%;
+            margin: 50px auto;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        .row {
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        button {
+            width: 60%;
+        }
+    }
+
+    /* Tablets (horizontal / vertical) */
+    @media(min-width: 769px) and (max-width: 1024px) {
+        .container {
+            width: 75%;
+        }
+
+        h1 {
+            font-size: 34px;
+        }
+
+        .row {
+            gap: 30px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Contact us</h1>
+
+    <form>
+        <div class="row">
+            <div class="field">
+                <label>First name *</label>
+                <input type="text" required>
+            </div>
+
+            <div class="field">
+                <label>Last name</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <div class="field" style="margin-bottom: 35px;">
+            <label>Email *</label>
+            <input type="email" required>
+        </div>
+
+        <div class="field">
+            <label>Write a message</label>
+            <textarea></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
